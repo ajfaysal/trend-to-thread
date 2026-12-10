@@ -12,8 +12,8 @@ picks an angle for your niche, and drafts a ready-to-post package:
 - **real sources** (Wikipedia + Hacker News) with links
 - an **interactive posting checklist** and a one-click **Markdown export**
 
-Built as a showcase project by **MD Faysal Howlader** ([@ajfaysal](https://github.com/ajfaysal) ·
-[@0xFaysalAI](https://x.com/0xFaysalAI)) — Solana / Web3 developer, AI-automation
+Built as a showcase project by **MD Faysal Howlader** ([GitHub: ajfaysal](https://github.com/ajfaysal) ·
+[X: @0xFaysalAI](https://x.com/0xFaysalAI)) — Solana / Web3 developer, AI-automation
 builder and content creator.
 
 ## Why this, not a caption generator?

@@ -21,7 +21,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                   <p className="text-xs leading-tight text-slate-400">AI content agent — trending topic → thread + video script</p>
                 </div>
               </div>
-              <a href="https://github.com/ajfaysal" target="_blank" rel="noopener noreferrer" className="hidden rounded-full border border-ink-600 bg-ink-800 px-3 py-1 text-xs font-medium text-slate-300 hover:border-accent hover:text-accent sm:inline-block">@ajfaysal · @0xFaysalAI</a>
+              <a href="https://github.com/ajfaysal" target="_blank" rel="noopener noreferrer" className="hidden rounded-full border border-ink-600 bg-ink-800 px-3 py-1 text-xs font-medium text-slate-300 hover:border-accent hover:text-accent sm:inline-block">@ajfaysal</a>
             </div>
           </header>
           <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6 sm:py-8">{children}</main>
